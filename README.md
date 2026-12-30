@@ -1,35 +1,34 @@
-# Hi, I'm Menna Fawzy
+<img src="assets/banner.svg" alt="Menna Fawzy, Quality Assurance Engineer" width="100%">
 
-**Quality Assurance Engineer** with 2 years of experience testing web and mobile applications.
+I test web and mobile apps. I have 2 years of experience, and I currently run QA for all projects at **Smartly Tech**.
 
-I currently own QA across all company projects at **Smartly Tech**, from test planning and documentation to defect tracking and reporting results to stakeholders.
+## What I test
 
-## What I do
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="Manual testing for web and mobile apps, API testing with Postman, performance testing with cloud and AI tools, and automation with Selenium basics" width="100%">
+</picture>
 
-- **Test planning and design:** test strategy, test cases and scenarios based on business and technical requirements
-- **Manual testing:** functional, regression and smoke testing for web and mobile
-- **API testing:** validating requests, responses and expected behavior with Postman
-- **Performance testing:** managing cloud-based, AI-assisted test runs and analyzing the results
-- **Defect management:** clear, trackable bug reports in Jira
+## How I work
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <img src="assets/workflow-light.svg" alt="Four steps: plan, write cases, test, report" width="100%">
+</picture>
 
 ## Tools
 
-| Area | Tools |
-| --- | --- |
-| API testing | Postman |
-| Automation | Selenium (basic scripts) |
-| Tracking and version control | Jira, ClickUp, Git |
-| Development background | HTML, CSS, Angular, React, Laravel, MySQL |
+`Postman` `Selenium` `Jira` `ClickUp` `Git`
+
+I also have a background in HTML, CSS, Angular, React, Laravel and MySQL.
 
 ## Experience
 
 - **Quality Assurance Engineer**, Smartly Tech (Nov 2026 – Present)
 - **Software Tester**, Qortova Company (Jan 2025 – Present)
 
-## Currently learning
+**Learning now:** test automation with Selenium and deeper API testing with Postman.
 
-Going deeper into test automation with Selenium, API testing with Postman, and advanced testing methodologies.
+**Education:** B.Eng. in Communication and Electronics, Delta University for Science and Technology
 
-## Education
-
-B.Eng. in Communication and Electronics, Delta University for Science and Technology (2017 – 2023)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/menna-fawzy18/)
